@@ -7,6 +7,12 @@ than adding Cloudflare-specific environment variables.
 
 ## Configure Access
 
+Review the Zero Trust plan checkout before activating it. A Free plan can still require a
+payment method and authorization for recurring charges above its included usage. A zero
+base price does not mean billing is disabled. If the operator requires no billing exposure,
+stop at that authorization step and choose another authentication provider. Never accept
+payment authorization or terms on the operator's behalf without their approval.
+
 In Cloudflare One, configure Cloudflare as an identity provider under **Integrations →
 Identity providers**. Keep **Restrict to account members** enabled. An email one-time PIN is
 another supported Access login method.

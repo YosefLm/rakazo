@@ -217,6 +217,8 @@ is unreachable or takes longer than three seconds, the password is accepted and 
 
 ## OpenID Connect SSO
 
+For Cloudflare Access, follow the [Cloudflare login setup](self-host-cloudflare-login.md).
+
 SSO works with a self-hosted or hosted OpenID Connect provider. Leave its settings unset to
 keep password authentication alone. Configure all three credentials together on the API:
 
